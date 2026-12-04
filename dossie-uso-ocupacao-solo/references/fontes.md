@@ -3,24 +3,8 @@
 O dossiê não cria dado: reúne o que cada fonte entrega para o perímetro. Esta
 página diz o que é cada fonte e até onde ela vai.
 
-## Cadastro Ambiental Rural (SICAR)
-
-- **O que é**: registro público eletrônico, autodeclaratório, dos imóveis
-  rurais. O proprietário ou possuidor desenha o imóvel e as áreas (reserva
-  legal, APP, remanescente de vegetação nativa, área consolidada).
-- **De onde vem**: consulta pública do SICAR (`consulta.car.gov.br`), a mesma
-  que a skill `consulta-car` usa. A ferramenta do dossiê faz a consulta pelo
-  número do CAR.
-- **O que o dossiê mostra**: situação do cadastro (ativo, pendente, suspenso
-  ou cancelado), condição da análise, datas de inscrição e de retificação,
-  módulos fiscais, sobreposições informadas e a área de cada tema declarado.
-- **Limites**:
-  - constar no CAR não é ser aprovado: a análise é do órgão ambiental;
-  - o cadastro muda a cada retificação, e o dossiê é a foto do dia da consulta;
-  - os temas se sobrepõem entre si; as linhas da tabela não se somam;
-  - as sobreposições (terra indígena, unidade de conservação, quilombo, área
-    embargada, terras da União) saem como o serviço devolve, um número por
-    imóvel, sem a unidade documentada.
+O dossiê sai do perímetro do imóvel (um arquivo ou uma fazenda salva) e não
+traz o Cadastro Ambiental Rural: ele não sai pelo número do CAR.
 
 ## Uso e cobertura do solo (MapBiomas)
 
@@ -75,12 +59,18 @@ página diz o que é cada fonte e até onde ela vai.
   levantamento topográfico. As faixas de mecanização são referência técnica
   usual, não regra.
 
-## Unidades de conservação, terras indígenas e termos de embargo
+## Unidades de conservação, terras indígenas, termos de embargo e florestas públicas
 
-- **O que é**: três bases públicas cruzadas com o perímetro. Unidades de
+- **O que é**: bases públicas cruzadas com o perímetro. Unidades de
   conservação: Cadastro Nacional de Unidades de Conservação (CNUC), do
   Ministério do Meio Ambiente. Terras indígenas: FUNAI. Termos de embargo:
-  IBAMA e ICMBio.
+  IBAMA e ICMBio. Florestas públicas: Cadastro Nacional de Florestas Públicas,
+  do Serviço Florestal Brasileiro, com as destinadas (Tipo A), mostradas ao
+  lado da base de cada órgão, e as não destinadas (Tipo B).
+- **Divergência entre as fontes**: onde a base do órgão e o cadastro de
+  florestas públicas registram áreas diferentes, o dossiê mostra os hectares
+  de cada uma e a diferença, como fato, cada fonte com a sua data. Não diz qual
+  das duas está certa.
 - **O que o dossiê mostra**: o que sobrepõe o perímetro (quantos, hectares e
   % da área) e o que fica perto (até 10 km para unidade de conservação e terra
   indígena; até 1 km para termo de embargo), com a data de cada base.
@@ -90,8 +80,8 @@ página diz o que é cada fonte e até onde ela vai.
   localização, que não entram no cruzamento.
 - **Limites**: é a leitura das bases na data de cada uma; não equivale a
   certidão e não substitui a consulta ao órgão. Ficam de fora territórios
-  quilombolas, assentamentos, florestas públicas, embargos de órgãos estaduais
-  e a zona de amortecimento de cada unidade. Estar dentro de unidade de uso
+  quilombolas, assentamentos, embargos de órgãos estaduais e a zona de
+  amortecimento de cada unidade. Estar dentro de unidade de uso
   sustentável não diz, por si, o que é permitido: as regras são de cada unidade.
 
 ## Solo: textura e carbono (SoilGrids)
