@@ -7,23 +7,20 @@ a fonte e a data.
 
 **O que o documento reúne:**
 
-- **CAR** (pelo número): situação do cadastro, condição da análise e as áreas
-  declaradas de reserva legal, vegetação nativa, área consolidada e APP.
 - **Uso do solo de 1985 a hoje** e a situação frente às datas-marco de 2008,
   2019 e 2020.
 - **Cobertura do solo recente**: as classes dos últimos 12 meses, com pixel de
   10 m.
 - **PRODES e DETER** (INPE): polígonos de supressão por período e os alertas.
-- **Declarado no CAR ao lado do observado**: os dois números e a diferença.
 - **Relevo** e **imagem de satélite**, inclusive a de 2 m quando existe.
-- **Restrições**: unidades de conservação, terras indígenas e termos de
-  embargo que o perímetro sobrepõe ou que ficam perto. Os termos saem pelo
-  número, sem nome nem documento de pessoa.
+- **Restrições**: unidades de conservação, terras indígenas, termos de
+  embargo e florestas públicas que o perímetro sobrepõe ou que ficam perto. Os
+  termos saem pelo número, sem nome nem documento de pessoa.
 - **Solo**: textura e carbono por profundidade, como estimativa de um mapa
   mundial de 250 m.
 
-Entra pelo **número do CAR**, por um **arquivo de perímetro** ou por uma
-**fazenda salva** na conta.
+Sai do **perímetro do imóvel**: um **arquivo de perímetro** ou uma **fazenda
+salva** na conta. Não sai pelo número do CAR.
 
 ## O que precisa
 
